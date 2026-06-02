@@ -1,0 +1,16 @@
+
+@font-face {
+    font-family: 'Monserrat';
+    src: url(/public/fonts/Montserrat-Medium.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: 'Monserrat';
+    src: url(/public/fonts/Montserrat-ExtraBold.ttf);
+    font-weight: 800;
+}
+@font-face {
+    font-family: 'Fustat';
+    src: url(/public/fonts/Fustat-Medium.ttf);
+    font-weight: 600;
+}
